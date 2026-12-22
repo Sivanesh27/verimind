@@ -15,7 +15,7 @@ export default function RunCard({ run, onClarify, defaultExpanded = true }) {
   return (
     <article className="run">
       <div className="bubble user">
-        <p>{run.query}</p>
+        <p><span>{run.query}</span></p>
         <div className="muted small">{isBaseline ? 'Baseline agent' : 'Trust-aware agent'} · {timeAgo(run.created_at || Date.now())}</div>
       </div>
 
@@ -32,7 +32,7 @@ export default function RunCard({ run, onClarify, defaultExpanded = true }) {
               {run.answered_by === 'human' && <span className="badge tone-info">Answered by human reviewer</span>}
               {run.latency_ms != null && <span className="muted small">{ms(run.latency_ms)}</span>}
             </div>
-            <p className="answer">{run.answer}</p>
+            <p className="answer"><span>{run.answer}</span></p>
           </>
         )}
 
