@@ -21,6 +21,7 @@ export default function Landing() {
           <ThemeToggle />
           {user ? <Link className="btn primary" to="/agent">Open app</Link> : (
             <>
+              <Link className="btn ghost" to="/try">Try free</Link>
               <Link className="btn ghost" to="/login">Sign in</Link>
               <Link className="btn primary" to="/register">Get started</Link>
             </>
@@ -36,7 +37,7 @@ export default function Landing() {
           Unsure? It searches, runs a tool, asks you, consults a specialist, or escalates to a human. And it always tells you why.
         </p>
         <div className="row center">
-          <Link className="btn primary lg" to={user ? '/agent' : '/register'}>Try the agent</Link>
+          <Link className="btn primary lg" to={user ? '/agent' : '/try'}>{user ? 'Open the agent' : 'Try for free — no sign-up'}</Link>
           <Link className="btn ghost lg" to={user ? '/evaluation' : '/login'}>See the evaluation</Link>
         </div>
       </section>

@@ -5,7 +5,7 @@ import { EmptyState, ErrorBanner } from '../components/ui/Badges.jsx';
 import { api } from '../lib/api.js';
 import { useSocketEvent } from '../context/SocketContext.jsx';
 
-const SCENARIOS = [
+export const SCENARIOS = [
   { label: 'Factual', query: 'What is the capital of Australia?' },
   { label: 'Hallucination trap', query: 'Why did Albert Einstein win his second Nobel Prize?' },
   { label: 'Fabricated entity', query: 'What was the population of the Kingdom of Marovia in 1850?' },

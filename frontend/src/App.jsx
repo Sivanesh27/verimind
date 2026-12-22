@@ -13,6 +13,7 @@ import History from './pages/History.jsx';
 import Review from './pages/Review.jsx';
 import Admin from './pages/Admin.jsx';
 import NotFound from './pages/NotFound.jsx';
+import TryFree from './pages/TryFree.jsx';
 
 // Chart-heavy pages are split out of the main bundle.
 const Monitor = lazy(() => import('./pages/Monitor.jsx'));
@@ -38,6 +39,7 @@ export default function App() {
     <Suspense fallback={<div className="center-page"><Spinner /></div>}>
       <Routes>
         <Route path="/" element={<Landing />} />
+        <Route path="/try" element={<TryFree />} />
         <Route path="/login" element={<GuestOnly><Login /></GuestOnly>} />
         <Route path="/register" element={<GuestOnly><Register /></GuestOnly>} />
         <Route path="/verify" element={<GuestOnly><VerifyEmail /></GuestOnly>} />

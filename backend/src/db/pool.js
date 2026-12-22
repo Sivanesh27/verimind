@@ -1,7 +1,7 @@
 import pg from 'pg';
 import { env } from '../config/env.js';
 
-const isLocal = /localhost|127\.0\.0\.1/.test(env.databaseUrl);
+const isLocal = /localhost|127\.0\.0\.1|sslmode=disable/.test(env.databaseUrl);
 
 export const pool = new pg.Pool({
   connectionString: env.databaseUrl,
