@@ -16,7 +16,9 @@ export default function TryFree() {
   const [error, setError] = useState(null);
   const bottomRef = useRef(null);
 
-  useEffect(() => bottomRef.current?.scrollIntoView({ behavior: 'smooth' }), [runs.length, sending]);
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [runs.length, sending]);
 
   async function submit(e) {
     e.preventDefault();
